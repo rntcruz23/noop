@@ -1535,6 +1535,14 @@
       "You've effectively met your current sleep need across \\(span)."
     ],
     [
+      "Strand/Screens/SleepHRChart.swift",
+      "Sleeping HR · \\(Int((bpms.min() ?? 0).rounded()))–\\(Int((bpms.max() ?? 0).rounded())) bpm"
+    ],
+    [
+      "Strand/Screens/SleepHRChart.swift",
+      "Sleeping heart rate, \\(Int((bpms.min() ?? 0).rounded())) to \\(Int((bpms.max() ?? 0).rounded())) beats per minute through the night"
+    ],
+    [
       "Strand/Screens/SleepModel.swift",
       "\\(Night.spanFmt.string(from: onsetDay)) → \\(Night.dateFmt.string(from: wakeDay))"
     ],
